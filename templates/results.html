@@ -1,0 +1,42 @@
+<!doctype html>
+<title>色彩分解結果</title>
+<style>
+  .image-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 20px;
+  }
+  .image-box {
+    text-align: center;
+    margin: 10px;
+    border: 1px solid #ccc;
+    padding: 10px;
+  }
+  .image-box img {
+    max-width: 300px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+  }
+</style>
+
+<h1>格拉斯曼法則分解結果</h1>
+
+<div class="image-container">
+  <div class="image-box">
+    <h2>純色光 [F₀]</h2>
+    <p>色彩真正的色相／飽和度部分 (R-Xmin, G-Xmin, B-Xmin)</p>
+    <img src="data:image/png;base64,{{ f0_img }}" alt="純色光 F0">
+  </div>
+  
+  <div class="image-box">
+    <h2>白光 [W] (亮度成分)</h2>
+    <p>白光成分 (Xmin, Xmin, Xmin)。它提高了明度，降低了純度。</p>
+    <img src="data:image/png;base64,{{ w_img }}" alt="白光 W">
+  </div>
+</div>
+
+<p style="text-align: center; margin-top: 30px;">
+  <a href="/">返回重新上傳</a>
+</p>
